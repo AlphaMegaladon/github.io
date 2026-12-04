@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" width="980" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">Healthy Top-Down vs. Hollow Top-Down</title>
+  <desc id="desc">Two panels comparing grounded top-down thinking with hollow buzzword top-down. Left: Grounded top-down starts with a clear overview, zooms down into real constraints and working code, and updates the map with ground truth. Right: Hollow top-down stays stuck at 10 km altitude, shuffling trendy acronyms and boxes without ever touching reality.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14.5px; fill: #1f2328; }
+    .heading { font-size: 23px; font-weight: 700; }
+    .panel-title { font-size: 18px; font-weight: 700; }
+    .muted { fill: #59636e; font-size: 13px; }
+    .caption { fill: #59636e; font-size: 14.5px; }
+    .panel { fill: #f6f8fa; stroke: #d1d9e0; stroke-width: 2; }
+    .box-blue { fill: #ddf4ff; stroke: #0969da; stroke-width: 1.8; }
+    .box-green { fill: #dafbe1; stroke: #1a7f37; stroke-width: 1.8; }
+    .box-amber { fill: #fff8c5; stroke: #9a6700; stroke-width: 1.8; }
+    .box-red { fill: #ffebe9; stroke: #cf222e; stroke-width: 1.8; }
+    .vec-green { stroke: #1a7f37; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .vec-blue { stroke: #0969da; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .vec-red { stroke: #cf222e; stroke-width: 2.5; stroke-dasharray: 5 4; fill: none; stroke-linecap: round; }
+    .divider { stroke: #8c959f; stroke-width: 1.5; stroke-dasharray: 6 5; }
+    .fill-green { fill: #1a7f37; }
+    .fill-blue { fill: #0969da; }
+    .fill-red { fill: #cf222e; }
+    .label-bold { font-weight: 700; font-size: 14px; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .muted, .caption { fill: #9198a1; }
+      .panel { fill: #151b23; stroke: #3d444d; }
+      .box-blue { fill: #0d233a; stroke: #4493f8; }
+      .box-green { fill: #122d1f; stroke: #3fb950; }
+      .box-amber { fill: #2b2111; stroke: #d29922; }
+      .box-red { fill: #311717; stroke: #f85149; }
+      .vec-green { stroke: #3fb950; }
+      .vec-blue { stroke: #4493f8; }
+      .vec-red { stroke: #f85149; }
+      .divider { stroke: #656d76; }
+      .fill-green { fill: #3fb950; }
+      .fill-blue { fill: #4493f8; }
+      .fill-red { fill: #f85149; }
+    }
+  </style>
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="fill-blue" d="M0,0 L10,5 L0,10 z"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="fill-green" d="M0,0 L10,5 L0,10 z"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="fill-red" d="M0,0 L10,5 L0,10 z"/>
+    </marker>
+  </defs>
+
+  <text class="heading" x="490" y="36" text-anchor="middle">Two Versions of Top-Down Thinking</text>
+
+  <!-- Left Panel: Grounded Top-Down -->
+  <g transform="translate(25, 58)">
+    <rect class="panel" x="0" y="0" width="445" height="320" rx="14"/>
+    <text class="panel-title" x="222" y="32" text-anchor="middle">1. Grounded Top-Down (The Zoom Loop)</text>
+    <text class="muted" x="222" y="52" text-anchor="middle">Navigate from above, verify at ground level</text>
+
+    <!-- High level box -->
+    <rect class="box-blue" x="72" y="74" width="300" height="52" rx="8"/>
+    <text class="label-bold" x="222" y="95" text-anchor="middle">10 km View: Problem Map &amp; Priorities</text>
+    <text class="muted" x="222" y="114" text-anchor="middle">Keep the big picture; pick where to dig</text>
+
+    <!-- Down arrow (left side) -->
+    <path class="vec-blue" d="M 145,126 L 145,202" marker-end="url(#arr-blue)"/>
+    <text class="fill-blue" x="133" y="168" text-anchor="end" font-size="12.5" font-weight="600">Zoom in</text>
+
+    <!-- Up arrow (right side) -->
+    <path class="vec-green" d="M 299,208 L 299,132" marker-end="url(#arr-green)"/>
+    <text class="fill-green" x="311" y="168" text-anchor="start" font-size="12.5" font-weight="600">Update map</text>
+
+    <!-- Reality line -->
+    <line class="divider" x1="26" y1="168" x2="70" y2="168"/>
+    <line class="divider" x1="164" y1="168" x2="280" y2="168"/>
+    <line class="divider" x1="398" y1="168" x2="419" y2="168"/>
+
+    <!-- Ground level box -->
+    <rect class="box-green" x="72" y="208" width="300" height="56" rx="8"/>
+    <text class="label-bold" x="222" y="230" text-anchor="middle">Ground Level: Code, Physics &amp; Constraints</text>
+    <text class="muted" x="222" y="249" text-anchor="middle">Test assumptions against ugly real details</text>
+
+    <text class="fill-green" x="222" y="298" text-anchor="middle" font-weight="600">Abstraction becomes earned clarity</text>
+  </g>
+
+  <!-- Right Panel: Hollow Top-Down -->
+  <g transform="translate(510, 58)">
+    <rect class="panel" x="0" y="0" width="445" height="320" rx="14"/>
+    <text class="panel-title" x="222" y="32" text-anchor="middle">2. Hollow Top-Down (The Buzzword Trap)</text>
+    <text class="muted" x="222" y="52" text-anchor="middle">Stuck in the clouds, zero contact with reality</text>
+
+    <!-- Top loop boxes -->
+    <rect class="box-amber" x="34" y="76" width="166" height="54" rx="8"/>
+    <text class="label-bold" x="117" y="98" text-anchor="middle">Shiny Boxes</text>
+    <text class="muted" x="117" y="116" text-anchor="middle">"Agentic AI Platform"</text>
+
+    <rect class="box-amber" x="245" y="76" width="166" height="54" rx="8"/>
+    <text class="label-bold" x="328" y="98" text-anchor="middle">Confident Labels</text>
+    <text class="muted" x="328" y="116" text-anchor="middle">"Cloud-Native Synergy"</text>
+
+    <!-- Circular arrows at top -->
+    <path class="vec-red" d="M 200,94 L 240,94" marker-end="url(#arr-red)"/>
+    <path class="vec-red" d="M 245,114 L 205,114" marker-end="url(#arr-red)"/>
+
+    <!-- Hard cloud barrier -->
+    <line class="divider" x1="26" y1="168" x2="419" y2="168"/>
+    <text class="fill-red" x="222" y="160" text-anchor="middle" font-size="12.5" font-weight="700">Reality Barrier (Never Crossed)</text>
+
+    <!-- Untouched ground -->
+    <rect class="box-red" x="72" y="208" width="300" height="56" rx="8"/>
+    <text class="label-bold fill-red" x="222" y="230" text-anchor="middle">Actual Mechanism: Unknown</text>
+    <text class="muted" x="222" y="249" text-anchor="middle">Breaks the moment someone asks "how exactly?"</text>
+
+    <text class="fill-red" x="222" y="298" text-anchor="middle" font-weight="600">Abstraction becomes a disguise for not knowing</text>
+  </g>
+
+  <text class="caption" x="490" y="406" text-anchor="middle">Top-down is a navigation tool, not a substitute for understanding what happens underneath.</text>
+</svg>

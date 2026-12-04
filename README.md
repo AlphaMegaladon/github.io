@@ -15,6 +15,15 @@
 ## Posts
 
 <div class="post-list">
+  <a class="post-card" href="posts/2026-w49.html">
+    <div class="post-card-meta">
+      <span>2026-12-04 · Week 49</span>
+      <span class="post-card-tag">Mental Models &amp; Work</span>
+    </div>
+    <div class="post-card-title">2026-W49: Why Top-Down Thinking Is Essential (And Why I Still Hate It Sometimes)</div>
+    <p class="post-card-excerpt">Top-down thinking gives you a map and protects focus, yet it also makes it dangerously easy to hide behind buzzwords. How to tell earned compression from hollow abstraction.</p>
+  </a>
+
   <a class="post-card" href="posts/2026-w48.html">
     <div class="post-card-meta">
       <span>2026-11-27 · Week 48</span>
