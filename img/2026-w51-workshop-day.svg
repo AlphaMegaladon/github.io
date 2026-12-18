@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-labelledby="title desc">
+  <title id="title">Same lunch break, different results</title>
+  <desc id="desc">My plan puts meditation before lunch and handwriting practice after it. During a busy week I often lacked the headspace to meditate, while handwriting practice still fit after lunch.</desc>
+  <style>
+    svg { --ink:#1f2328; --sub:#59636e; --paper:#fff; --edge:#d1d9e0; --soft:#f0f3f6; --blue:#075cb9; --sky:#e5f2ff; --mint:#e6faec; --green:#176c3a; --rust:#ad4319; --peach:#fff1e5; }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --sub:#aab6c3; --paper:#0d1117; --edge:#3d4857; --soft:#212933; --blue:#70b7ff; --sky:#112a44; --mint:#112d22; --green:#68da91; --rust:#ffad78; --peach:#3a241c; }
+    }
+    text { font: 20px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill:var(--ink); }
+    .title { font-size:29px; font-weight:700; }
+    .label { font-size:21px; font-weight:700; }
+    .small { font-size:17px; fill:var(--sub); }
+    .work { fill:var(--blue); }
+    .habit { fill:var(--green); font-weight:650; }
+    .extra { fill:var(--rust); font-weight:650; }
+    .icon { stroke:currentColor; stroke-width:2.4; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+  </style>
+  <defs>
+    <g id="lunch">
+      <rect x="374" width="152" height="86" rx="9" fill="var(--soft)"/>
+      <g transform="translate(436 13)" class="icon" color="var(--sub)">
+        <circle cx="14" cy="14" r="8"/>
+        <path d="M0 2v24M-4 2v7q4 5 8 0V2M28 26V2q-5 5-4 14h4"/>
+      </g>
+      <text x="450" y="69">Lunch</text>
+    </g>
+    <g id="ends" fill="var(--sky)">
+      <rect x="24" width="150" height="86" rx="9"/>
+      <rect x="726" width="150" height="86" rx="9"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="898" height="408" rx="18" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <text x="25" y="46" class="title">Same lunch break, different results</text>
+  <text x="875" y="44" text-anchor="end" class="small">My December routine</text>
+  <path d="M25 67H875" stroke="var(--edge)"/>
+  <text x="25" y="103" class="label">The plan</text>
+  <g transform="translate(0 118)" text-anchor="middle">
+    <use href="#ends"/><use href="#lunch"/>
+    <rect x="182" width="184" height="86" rx="9" fill="var(--mint)"/>
+    <rect x="534" width="184" height="86" rx="9" fill="var(--mint)"/>
+    <text class="work" x="99" y="50">Work</text>
+    <g class="icon" color="var(--green)">
+      <circle cx="274" cy="28" r="13"/><path d="M274 20v8l6 3"/>
+      <path d="M614 40l2-8 17-17 6 6-17 17zM629 19l6 6M616 32l6 6"/>
+    </g>
+    <text class="habit" x="274" y="69">Meditate</text>
+    <text class="habit" x="626" y="69">Handwriting</text>
+    <text class="work" x="801" y="50">Work</text>
+  </g>
+  <path d="M274 207v41M626 207v41" stroke="var(--edge)" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="25" y="239" class="label">A busy day</text>
+  <g transform="translate(0 254)" text-anchor="middle">
+    <use href="#ends"/><use href="#lunch"/>
+    <rect x="182" width="184" height="86" rx="9" fill="var(--peach)"/>
+    <rect x="534" width="184" height="86" rx="9" fill="var(--mint)"/>
+    <text class="work" x="99" y="50">Work</text>
+    <path class="icon" color="var(--rust)" d="M265 19l18 18m0-18-18 18"/>
+    <text class="extra" x="274" y="69">No headspace</text>
+    <path class="icon" color="var(--green)" d="M614 28l8 8 16-18"/>
+    <text class="habit" x="626" y="69">Handwriting</text>
+    <text class="work" x="801" y="50">Work</text>
+  </g>
+  <text x="450" y="383" text-anchor="middle">Would meditation work better at a different time?</text>
+</svg>

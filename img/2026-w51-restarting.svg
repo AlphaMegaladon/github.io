@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 502" width="900" height="502" role="img" aria-labelledby="title desc">
+  <title id="title">What happens after two missed days?</title>
+  <desc id="desc">Illustrative totals for a daily habit over twelve days. Doing it every day gives twelve sessions. Skipping days five and six and restarting on day seven gives ten. Stopping after day four leaves four sessions.</desc>
+  <style>
+    svg { --ink:#1f2328; --sub:#59636e; --paper:#fff; --edge:#d1d9e0; --blue:#0969da; --green:#137639; --rust:#ad4319; --peach:#fff1e5; }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --sub:#aab6c3; --paper:#0d1117; --edge:#3d4857; --blue:#70b7ff; --green:#68da91; --rust:#ffad78; --peach:#3a241c; }
+    }
+    text { font: 20px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill:var(--ink); }
+    .title { font-size:29px; font-weight:700; }
+    .small { font-size:17px; fill:var(--sub); }
+    .total { font-size:21px; font-weight:700; }
+    .line { stroke:currentColor; stroke-width:5; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+    .point { stroke:var(--paper); stroke-width:2; fill:currentColor; }
+  </style>
+  <rect x="1" y="1" width="898" height="500" rx="18" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <text class="title" x="25" y="44">What happens after two missed days?</text>
+  <text class="small" x="874" y="43" text-anchor="end">A 12-day example</text>
+  <path d="M25 67H875" stroke="var(--edge)"/>
+  <text class="small" x="25" y="97">Total sessions</text>
+  <rect x="296" y="110" width="96" height="296" rx="8" fill="var(--peach)"/>
+  <text x="344" y="142" text-anchor="middle" style="fill:var(--rust);font-size:17px">Two days</text>
+  <text x="344" y="164" text-anchor="middle" style="fill:var(--rust);font-size:17px">off</text>
+  <path d="M80 118H656M80 214H656M80 310H656M80 406H656" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <g text-anchor="end">
+    <text class="small" x="64" y="124">12</text>
+    <text class="small" x="64" y="220">8</text>
+    <text class="small" x="64" y="316">4</text>
+    <text class="small" x="64" y="412">0</text>
+  </g>
+  <g text-anchor="middle">
+    <text class="small" x="128" y="434">1</text><text class="small" x="176" y="434">2</text>
+    <text class="small" x="224" y="434">3</text><text class="small" x="272" y="434">4</text>
+    <text class="small" x="320" y="434">5</text><text class="small" x="368" y="434">6</text>
+    <text class="small" x="416" y="434">7</text><text class="small" x="464" y="434">8</text>
+    <text class="small" x="512" y="434">9</text><text class="small" x="560" y="434">10</text>
+    <text class="small" x="608" y="434">11</text><text class="small" x="656" y="434">12</text>
+    <text class="small" x="392" y="468">Day</text>
+  </g>
+  <!-- All three examples share days 1–4. The two interrupted paths share days 5–6. -->
+  <g color="var(--ink)">
+    <path class="line" d="M80 406L272 310H368"/>
+    <circle class="point" cx="128" cy="382" r="6"/><circle class="point" cx="176" cy="358" r="6"/>
+    <circle class="point" cx="224" cy="334" r="6"/><circle class="point" cx="320" cy="310" r="6"/>
+  </g>
+  <g color="var(--blue)">
+    <path class="line" d="M272 310L656 118" stroke-dasharray="9 9" style="stroke-width:3.5"/>
+    <circle class="point" cx="656" cy="118" r="7"/>
+    <text class="total" x="678" y="125" style="fill:currentColor">12 · Every day</text>
+  </g>
+  <g color="var(--rust)">
+    <path class="line" d="M368 310H656" stroke-dasharray="2 10" style="stroke-width:4"/>
+    <circle class="point" cx="656" cy="310" r="7"/>
+    <text class="total" x="678" y="317" style="fill:currentColor">4 · Stopped</text>
+  </g>
+  <g color="var(--green)">
+    <path class="line" d="M368 310L656 166"/>
+    <circle class="point" cx="416" cy="286" r="7"/><circle class="point" cx="464" cy="262" r="6"/>
+    <circle class="point" cx="512" cy="238" r="6"/><circle class="point" cx="560" cy="214" r="6"/>
+    <circle class="point" cx="608" cy="190" r="6"/><circle class="point" cx="656" cy="166" r="7"/>
+    <text class="total" x="678" y="173" style="fill:currentColor">10 · Restarted</text>
+    <path d="M416 324V299m-6 7 6-7 6 7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    <text x="416" y="350" style="fill:currentColor;font-weight:650">Back on day 7</text>
+  </g>
+  <circle class="point" color="var(--ink)" cx="272" cy="310" r="7"/>
+  <circle class="point" color="var(--ink)" cx="368" cy="310" r="7"/>
+</svg>

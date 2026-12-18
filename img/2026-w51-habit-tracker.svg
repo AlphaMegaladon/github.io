@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 502" width="900" height="502" role="img" aria-labelledby="title desc">
+  <title id="title">My habit tracker for December 2026</title>
+  <desc id="desc">One blank week from the monthly template. Four habits have a specific trigger around work or lunch. Two more have a row of their own.</desc>
+  <style>
+    svg { --ink:#1f2328; --sub:#59636e; --paper:#fff; --edge:#d1d9e0; --soft:#f6f8fa; --blue:#0969da; --sky:#e5f2ff; --mint:#e6faec; --green:#176c3a; }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --sub:#aab6c3; --paper:#0d1117; --edge:#3d4857; --soft:#151b23; --blue:#70b7ff; --sky:#112a44; --mint:#112d22; --green:#68da91; }
+    }
+    text { font: 20px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill:var(--ink); }
+    .title { font-size:29px; font-weight:700; }
+    .small { font-size:17px; fill:var(--sub); }
+    .head { font-size:16px; font-weight:700; fill:var(--sub); letter-spacing:1px; }
+    .habit { font-weight:650; fill:var(--green); }
+    .icon { fill:none; stroke:var(--blue); stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
+  </style>
+  <defs>
+    <g id="row">
+      <rect x="22" width="211" height="55" rx="9" fill="var(--soft)"/>
+      <path d="M244 27h19m-7-7 7 7-7 7" class="icon"/>
+      <rect x="275" width="255" height="55" rx="9" fill="var(--mint)"/>
+    </g>
+    <g id="boxes" fill="var(--paper)" stroke="var(--edge)" stroke-width="2">
+      <rect x="556" width="28" height="28" rx="6"/>
+      <rect x="603" width="28" height="28" rx="6"/>
+      <rect x="650" width="28" height="28" rx="6"/>
+      <rect x="697" width="28" height="28" rx="6"/>
+      <rect x="744" width="28" height="28" rx="6"/>
+      <rect x="791" width="28" height="28" rx="6"/>
+      <rect x="838" width="28" height="28" rx="6"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="898" height="500" rx="18" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <g class="icon" transform="translate(24 21)">
+    <rect x="1" y="5" width="30" height="27" rx="5"/>
+    <path d="M1 14h30M9 1v8M23 1v8M10 22l4 4 8-8"/>
+  </g>
+  <text class="title" x="70" y="49">My habit tracker</text>
+  <text class="small" x="875" y="46" text-anchor="end">December 2026 · One blank week</text>
+  <path d="M22 72H878" stroke="var(--edge)"/>
+  <rect x="782" y="80" width="94" height="402" rx="10" fill="var(--sky)"/>
+  <g class="head">
+    <text class="head" x="39" y="105">TRIGGER</text>
+    <text class="head" x="293" y="105">HABIT</text>
+  </g>
+  <g text-anchor="middle">
+    <text class="head" x="570" y="105">M</text><text class="head" x="617" y="105">T</text>
+    <text class="head" x="664" y="105">W</text><text class="head" x="711" y="105">T</text>
+    <text class="head" x="758" y="105">F</text><text class="head" x="805" y="105">S</text>
+    <text class="head" x="852" y="105">S</text>
+  </g>
+  <use href="#row" y="119"/><use href="#boxes" y="133"/>
+  <text x="39" y="154">Before work</text>
+  <text class="habit" x="293" y="143">iCanStudy</text>
+  <text class="small" x="293" y="164">5–10 min</text>
+  <use href="#row" y="180"/><use href="#boxes" y="194"/>
+  <text x="39" y="215">Start of work</text>
+  <text class="habit" x="293" y="204">Daily planning</text>
+  <text class="small" x="293" y="225">Priorities and schedule</text>
+  <use href="#row" y="241"/><use href="#boxes" y="255"/>
+  <text x="39" y="276">Before lunch</text>
+  <text class="habit" x="293" y="265">Focus meditation</text>
+  <text class="small" x="293" y="286">5–15 min</text>
+  <use href="#row" y="302"/><use href="#boxes" y="316"/>
+  <text x="39" y="337">After lunch</text>
+  <text class="habit" x="293" y="326">Handwriting practice</text>
+  <text class="small" x="293" y="347">Drills and free writing</text>
+  <rect x="22" y="363" width="508" height="55" rx="9" fill="var(--mint)"/>
+  <text class="habit" x="39" y="398">Grease the Groove</text>
+  <text class="small" x="293" y="398">Short sets during the day</text>
+  <use href="#boxes" y="377"/>
+  <rect x="22" y="424" width="508" height="55" rx="9" fill="var(--mint)"/>
+  <text class="habit" x="39" y="459">Reflection</text>
+  <text class="small" x="293" y="459">What could I improve?</text>
+  <use href="#boxes" y="438"/>
+</svg>

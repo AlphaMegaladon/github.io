@@ -15,6 +15,15 @@
 ## Posts
 
 <div class="post-list">
+  <a class="post-card" href="posts/2026-w51.html">
+    <div class="post-card-meta">
+      <span>2026-12-19 · Week 51</span>
+      <span class="post-card-tag">Habits &amp; Work</span>
+    </div>
+    <div class="post-card-title">2026-W51: Why I Leave Some Boxes Empty in My Habit Tracker</div>
+    <p class="post-card-excerpt">How did I manage a 34-hour fast in a week when I struggled to find five minutes to meditate? It helps to read my habit tracker in two directions.</p>
+  </a>
+
   <a class="post-card" href="posts/2026-w49.html">
     <div class="post-card-meta">
       <span>2026-12-04 · Week 49</span>
