@@ -1,0 +1,207 @@
+:root {
+  color-scheme: light;
+  --bg: #fff;
+  --text: #152d40;
+  --muted: #526678;
+  --line: #d7e1e7;
+  --soft: #f4f7f9;
+  --hover: #edf4f6;
+  --track: #e6edf2;
+  --blue: #215fae;
+  --teal: #087568;
+  --selected: #17364b;
+  --on: white;
+  --focus: #7856c6;
+  --gutter: clamp(14px, 3.2vw, 32px);
+  --gap: clamp(12px, 3.7vw, 36px);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #10191f;
+    --text: #e6edf3;
+    --muted: #a3b6c4;
+    --line: #31424d;
+    --soft: #17252e;
+    --hover: #1d313e;
+    --track: #293943;
+    --blue: #84baff;
+    --teal: #62ddc6;
+    --selected: #c1e8e4;
+    --on: #0c2027;
+    --focus: #b6a7fc;
+  }
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  font: 14px/1.45 system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+}
+main {
+  margin: 0 auto;
+  max-width: 1110px;
+  min-height: 520px;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+header, nav, footer, .options, .switch, .paging, #filters, .date, .dialog-heading {
+  display: flex;
+  align-items: center;
+}
+header, footer, .options, .dialog-heading { justify-content: space-between; gap: 12px }
+header { padding: 18px var(--gutter) 8px }
+h1, h2, h3, p { margin: 0 }
+h1 { font: 500 clamp(24px, 3.7vw, 36px)/1.2 Georgia, serif; letter-spacing: -.025em }
+.date { gap: 8px; font-size: 11px; font-weight: 720; letter-spacing: .14em; color: var(--teal); margin-bottom: 4px }
+.date svg { width: 20px; height: 14px }
+button, input, select {
+  font: inherit;
+  color: inherit;
+  padding: 7px 11px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-height: 36px;
+  min-width: 0;
+}
+button, select, summary { cursor: pointer }
+button { font-weight: 600 }
+button:hover:not(:disabled), select:hover, summary:hover { background-color: var(--hover) }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px }
+button:disabled { opacity: .4; cursor: default }
+#about { font-size: 13px; color: var(--muted); white-space: nowrap }
+nav { padding-inline: var(--gutter); gap: 25px; border-bottom: 1px solid var(--line) }
+nav button {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 11px 2px;
+  color: var(--muted);
+  border-bottom: 3px solid transparent;
+}
+nav button[aria-pressed=true] { border-color: var(--teal); color: var(--teal) }
+.controls { padding: 14px var(--gutter) }
+.switch { background: var(--soft); border-radius: 9px; padding: 3px; flex-shrink: 0 }
+.switch button { font-size: 13px; background: transparent; border: 0; min-height: 34px; padding: 6px 13px }
+.switch button[aria-pressed=true] { background: var(--selected); color: var(--on) }
+#hint, #key, #selection, #count, small { color: var(--muted); font-size: 12px }
+#hint { max-width: 53ch; text-align: right }
+#filters { gap: 7px; margin-top: 10px; font-size: 13px }
+#filters input { flex: 1.25 }
+#filters select { flex: 1 }
+#filters input::placeholder { color: var(--muted) }
+#selection { margin-top: 8px }
+#selection b { color: var(--text) }
+.grid { display: grid; grid-template-columns: minmax(0,1.14fr) repeat(2, minmax(0,1fr)); gap: var(--gap); align-items: center; padding-inline: var(--gutter) }
+#head { background: var(--soft); border-block: 1px solid var(--line); padding-block: 8px }
+#head button { text-align: left; border: 0; padding: 0; background: transparent; color: var(--muted); font-size: 12px }
+#head button:not(:first-child) { text-align: right }
+#head strong { display: block; font-size: clamp(14px, 2.2vw, 20px); font-weight: 660; letter-spacing: -.025em; color: var(--text) }
+#head span { display: inline-block; font-size: 13px }
+#head :is(.capital,.exposure) span:before {
+  content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px;
+  margin-right: 6px; background: currentColor;
+}
+#head .capital span, .capital b { color: var(--blue) }
+#head .exposure span, .exposure b { color: var(--teal) }
+#rows { overflow-y: auto; flex: 1; min-height: 125px; scrollbar-width: thin }
+details { border-bottom: 1px solid var(--line) }
+details[open] { background: var(--soft) }
+summary { list-style: none; padding-block: 11px; min-height: 61px }
+summary::-webkit-details-marker { display: none }
+.identity { display: flex; align-items: center; gap: 11px; overflow-wrap: anywhere }
+.identity::before {
+  content: '+';
+  font-size: 16px;
+  line-height: 21px;
+  width: 21px;
+  height: 21px;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--teal);
+  text-align: center;
+}
+details[open] .identity::before { content: '−'; color: var(--on); background: var(--selected) }
+.identity b { line-height: 1.25; display: block; font-weight: 635 }
+small { display: block; margin-top: 3px }
+.metric { text-align: right }
+.amount { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; margin-bottom: 6px; gap: 5px }
+.amount b { font-size: 15px; letter-spacing: -.02em }
+.track { display: block; height: 7px; background: var(--track); border-radius: 5px; overflow: hidden }
+.track i { display: block; height: 100%; background: var(--blue); border-radius: inherit }
+.exposure .track i { background: var(--teal) }
+.detail { padding-bottom: 16px }
+.detail .grid { padding-block: 4px; font-size: 13px; overflow-wrap: anywhere }
+.detail .grid span:not(:first-child) { text-align: right; overflow-wrap: normal }
+.detail .grid small { margin: 0 }
+.detail .legend { color: var(--muted); font-size: 12px; font-weight: 650 }
+.detail p, .detail button { margin: 7px var(--gutter) 0; font-size: 13px }
+.detail button { color: var(--teal) }
+.empty { padding: 26px var(--gutter); color: var(--muted) }
+footer { border-top: 1px solid var(--line); padding: 8px var(--gutter) }
+.paging { flex-shrink: 0; gap: 5px }
+#count { margin-right: 6px }
+.paging button, #close { font-size: 22px; line-height: 1; padding: 2px; width: 36px }
+dialog { width: min(94%,600px); max-height: 90vh; background: var(--bg); color: var(--text); border: 1px solid var(--line); padding: 0; border-radius: 14px }
+dialog::backdrop { background: #05131e82 }
+.dialog-heading { position: sticky; top: 0; padding: 14px 20px; background: var(--bg); border-bottom: 1px solid var(--line) }
+h2 { font-size: 18px }
+h3 { font-size: 15px; margin-top: 16px }
+article { padding: 8px 20px 20px }
+article p { margin-top: 8px; line-height: 1.6 }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 6px; font-size: 13px }
+dd { text-align: right; margin: 0 }
+@media (max-width: 730px) {
+  :root { --gap: 16px }
+  .amount { display: block; margin-bottom: 4px }
+  .amount b { display: block; font-size: 14px }
+  .amount span { font-size: 12px }
+  .options { align-items: flex-start; flex-direction: column; gap: 6px }
+  #hint { max-width: none; text-align: left }
+  .controls { padding-block: 10px }
+  .identity { gap: 6px }
+  nav { justify-content: space-between; gap: 0 }
+  nav button { font-size: 13px }
+}
+@media (max-width: 540px) {
+  :root { --gutter: 11px; --gap: 9px }
+  header { padding-block: 12px 4px }
+  .date { font-size: 10px }
+  .switch { width: 100% }
+  .switch button { flex: 1; padding-inline: 5px }
+  #filters { display: grid; grid-template-columns: 1fr 1fr }
+  #filters input { width: 100% }
+  #filters input { grid-column: 1 / -1 }
+  #filters select, #filters input { padding: 5px 3px }
+  #about { padding: 5px 8px }
+  #head button, #head span { font-size: 11px }
+  #head strong { font-size: 12px }
+  #head button:not(:first-child) strong { font-size: clamp(10px,3vw,13px) }
+  .identity { align-items: flex-start; gap: 4px; font-size: 13px }
+  .identity::before { border: 0; font-size: 14px; width: 14px; height: 16px; line-height: 15px }
+  .detail .grid { font-size: 11px }
+  .grid { grid-template-columns: minmax(0,1.22fr) repeat(2,minmax(0,1fr)) }
+  .amount span, small, #count, #key { font-size: 11px }
+  .track { height: 5px }
+  nav button { font-size: clamp(11px,3.55vw,14px); padding-inline: 0 }
+  summary { padding-block: 10px }
+  footer { gap: 5px }
+  #hint { font-size: 11.5px }
+}
+@media (max-width: 359px) {
+  :root { --gutter: 8px; --gap: 6px }
+  #head :is(.capital,.exposure) span:before { display: none }
+  h1 { font-size: 21px }
+  .amount span, .detail .grid { font-size: 10px }
+  .identity { font-size: 12px }
+}

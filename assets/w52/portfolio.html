@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Inside my portfolio · 23 December 2026</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="holdings.js"></script>
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div class="date"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M1 2h13M1 8h21M1 14h8" stroke="currentColor" stroke-width="3"/></svg>23 DEC 2026</div>
+        <h1>Inside my portfolio</h1>
+      </div>
+      <button id="about" aria-haspopup="dialog"><span aria-hidden="true">ⓘ</span> Method</button>
+    </header>
+    <nav aria-label="Explore portfolio">
+      <button data-view="countries">Countries</button>
+      <button data-view="companies">Companies</button>
+      <button data-view="positions">Positions</button>
+      <button data-view="leverage">Leverage</button>
+    </nav>
+    <section class="controls" aria-label="Chart controls">
+      <div class="options">
+        <div id="mode" class="switch" role="group"></div>
+        <span id="hint"></span>
+      </div>
+      <div id="filters" hidden>
+        <input type="search" id="search" aria-label="Find a company" placeholder="Name, ticker or ISIN" autocomplete="off">
+        <select id="country" aria-label="Country"></select>
+        <select id="holding" aria-label="Only contributions from this position"></select>
+        <select id="membership" aria-label="Companies in an index across all positions"></select>
+        <button id="reset">Reset</button>
+      </div>
+      <div id="selection" role="status" hidden></div>
+    </section>
+    <div id="head" class="grid"></div>
+    <section id="rows" tabindex="0" aria-label="Ranked values and details">
+      <noscript>Enable JavaScript for the interactive breakdown. Total capital is €255,498.70 and estimated exposure is €434,601.23.</noscript>
+    </section>
+    <footer>
+      <span id="key"></span>
+      <div class="paging">
+        <span id="count" aria-live="polite"></span>
+        <button id="prev" aria-label="Previous page">‹</button>
+        <button id="next" aria-label="Next page">›</button>
+      </div>
+    </footer>
+  </main>
+  <dialog aria-labelledby="method-title">
+    <div class="dialog-heading">
+      <h2 id="method-title">How to read the numbers</h2>
+      <button id="close" aria-label="Close method">×</button>
+    </div>
+    <article>
+      <p>These are my own investments on 23 December 2026. I left cash balances and a small bond fund out of this snapshot. I added up the unrounded amounts before rounding for display.</p>
+      <h3>Which total is 100%?</h3>
+      <p><strong>Capital</strong> is the value of my investments after subtracting the property loan. <strong>Exposure</strong> applies each leveraged product’s daily target and counts the property at its purchase price. Each percentage uses the total at the top of its own column. Filters keep those totals fixed.</p>
+      <p><strong>Stocks only</strong> includes the equity I could trace to companies. <strong>Whole portfolio</strong> also includes property, crypto, wallet balances, the unallocated part of insurance and other net fund assets. In the companies view those other assets only affect the denominators.</p>
+      <h3>Where does a holding belong?</h3>
+      <p>I use the stock’s country of risk where available, with fund classifications as a fallback. The country breakdown ignores where companies earn their revenue. I assign the property to Germany. Crypto, USDC and FiatX have no assigned country. Unidentified holdings stay separate.</p>
+      <p>I combine share classes and depositary receipts for each company. The Nasdaq-100 combines three products. MSCI World combines the ETF and an estimate for my insurance policies. A company can appear in more than one index.</p>
+      <h3>How close are the estimates?</h3>
+      <p>I used published ETF holdings as proxies for leveraged indices, including the futures underlying the 5× product. Daily targets reset, so multiplying a long-term return by the leverage factor would be misleading. The property uses the original purchase price. The combined ratio measures the size of my exposure across different assets.</p>
+      <p>The insurance values are from 1 December. I modeled two policies entirely and two at roughly half their value in MSCI World. Active funds account for about 26% of the stock exposure and their full lists are older. Individual names and weights may have changed. The model omits any additional leverage inside those funds.</p>
+      <h3>Dates of the holdings used</h3>
+      <dl id="dates"></dl>
+      <p>Dates refer to fund holdings or the export date. Equity weights of index proxies are normalized to 100%. The remaining net assets of the other funds stay in the overall total.</p>
+    </article>
+  </dialog>
+</body>
+</html>

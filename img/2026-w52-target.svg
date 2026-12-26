@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 472" width="900" height="531" role="img" aria-labelledby="title desc">
+  <title id="title">How I’d split €250,000 today</title>
+  <desc id="desc">My approximate target allocation before leverage. I’d put 36.5% or €91,250 in global equities outside the US and another 36.5% or €91,250 in leveraged products split 75% US and 25% Europe. Property would take 15% or €37,500. My incubator would get 12% or €30,000, with up to €10,000 per idea.</desc>
+  <style>
+    svg { --ink:#1f2937; --muted:#526272; --paper:#fff; --edge:#d1d9e0; --teal:#08796f; --blue:#2563b6; --ochre:#a55b0b; --purple:#7851ac; }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --muted:#afbfcb; --paper:#0d1117; --edge:#3d4857; --teal:#50d2c0; --blue:#7db7ff; --ochre:#f3b864; --purple:#c3a0ff; }
+    }
+    text { font:23px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; font-variant-numeric:tabular-nums; font-weight:700; fill:var(--ink); }
+    .title { font-size:30px; }
+    .sub { font-size:20px; font-weight:400; fill:var(--muted); }
+    .percent { font-size:22px; fill:var(--paper); }
+    .amount { text-anchor:end; }
+    .teal { fill:var(--teal); }
+    .blue { fill:var(--blue); }
+    .ochre { fill:var(--ochre); }
+    .purple { fill:var(--purple); }
+    @media (max-width:560px) {
+      text { font-size:25px; }
+      .sub { font-size:23px; }
+    }
+  </style>
+  <rect x="1" y="1" width="798" height="470" rx="17" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <text class="title" x="30" y="48">How I’d split €250,000 today</text>
+  <text class="sub" text-anchor="end" x="770" y="47">Before leverage</text>
+  <path d="M30 71H770 M400 173H770 M400 269H770 M400 365H770" stroke="var(--edge)"/>
+
+  <!-- Clockwise from 12 o’clock. Arc lengths use the unleveraged capital weights. -->
+  <g transform="translate(198 270)" text-anchor="middle">
+    <g stroke="var(--paper)" stroke-width="3">
+      <path class="teal" d="M0 -169A169 169 0 0 1 126.769 111.762L70.510 62.163A94 94 0 0 0 0 -94Z"/>
+      <path class="blue" d="M126.769 111.762A169 169 0 0 1 -167.667 21.181L-93.259 11.781A94 94 0 0 0 70.510 62.163Z"/>
+      <path class="ochre" d="M-167.667 21.181A169 169 0 0 1 -115.688 -123.196L-64.347 -68.523A94 94 0 0 0 -93.259 11.781Z"/>
+      <path class="purple" d="M-115.688 -123.196A169 169 0 0 1 0 -169V-94A94 94 0 0 0 -64.347 -68.523Z"/>
+    </g>
+    <text class="percent" x="120" y="-47">36.5%</text>
+    <text class="percent" x="-39" y="134">36.5%</text>
+    <text class="percent" x="-124" y="-37">15%</text>
+    <text class="percent" x="-49" y="-115">12%</text>
+    <text class="title" y="-1">€250,000</text>
+    <text class="sub" y="29">My target mix</text>
+  </g>
+  <rect x="400" y="103" width="17" height="17" rx="4" class="teal"/>
+  <text x="431" y="120">Global stocks</text>
+  <text x="770" y="120" class="amount teal">€91,250</text>
+  <text x="431" y="149" class="sub">A broad base outside the US</text>
+  <rect x="400" y="199" width="17" height="17" rx="4" class="blue"/>
+  <text x="431" y="216">Leveraged mix</text>
+  <text x="770" y="216" class="amount blue">€91,250</text>
+  <text x="431" y="245" class="sub">75% US · 25% Europe</text>
+  <rect x="400" y="295" width="17" height="17" rx="4" class="ochre"/>
+  <text x="431" y="312">Property</text>
+  <text x="770" y="312" class="amount ochre">€37,500</text>
+  <text x="431" y="341" class="sub">For stability and cash flow</text>
+  <rect x="400" y="391" width="17" height="17" rx="4" class="purple"/>
+  <text x="431" y="408">Incubator</text>
+  <text x="770" y="408" class="amount purple">€30,000</text>
+  <text x="431" y="437" class="sub">Up to €10,000 per idea</text>
+</svg>

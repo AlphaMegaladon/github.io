@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 474" width="900" height="533.25" role="img" aria-labelledby="title desc">
+  <title id="title">Where my leverage comes from</title>
+  <desc id="desc">On December 23, 2026, my €255,498.70 of invested capital included the equity in my property. Six leveraged products added €106,358.98 at their daily targets. Adding the €72,743.55 mortgage balance brings the property up to its purchase price and total modeled exposure to €434,601.23, or 1.70 times capital.</desc>
+  <style>
+    svg { --ink:#1f2937; --muted:#526272; --paper:#fff; --edge:#d1d9e0; --track:#edf1f5; --teal:#08796f; --blue:#2563b6; --ochre:#a55b0b; }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --muted:#afbfcb; --paper:#0d1117; --edge:#3d4857; --track:#222c39; --teal:#50d2c0; --blue:#7db7ff; --ochre:#f3b864; }
+    }
+    text { font:24px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; font-variant-numeric:tabular-nums; fill:var(--ink); }
+    .title { font-size:30px; font-weight:700; }
+    .note { font-size:20px; fill:var(--muted); }
+    .amount { text-anchor:end; font-weight:700; }
+    .total { font-size:28px; font-weight:700; }
+    .teal { fill:var(--teal); }
+    .blue { fill:var(--blue); }
+    .ochre { fill:var(--ochre); }
+    @media (max-width:560px) {
+      text { font-size:26px; }
+      .note { font-size:23px; }
+    }
+  </style>
+  <defs>
+    <!-- Each row shares a €434,601.23 scale, from x=30 to x=770. -->
+    <clipPath id="bar"><rect x="30" width="740" height="26" rx="6"/></clipPath>
+    <rect id="base" x="30" width="435.0403" height="26" class="teal"/>
+    <rect id="products" x="465.0403" width="181.0985" height="26" class="blue"/>
+    <rect id="mortgage" x="646.1388" width="123.8612" height="26" class="ochre"/>
+    <rect id="track" x="30" width="740" height="26" fill="var(--track)"/>
+  </defs>
+  <rect x="1" y="1" width="798" height="472" rx="17" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <text class="title" x="30" y="48">Where my leverage comes from</text>
+  <text class="note" text-anchor="end" x="770" y="47">Dec 23, 2026</text>
+  <path d="M30 71H770 M30 337H770" stroke="var(--edge)"/>
+
+  <text x="30" y="111">My invested capital</text>
+  <text class="amount teal" x="770" y="111">€255,498.70</text>
+  <g transform="translate(0 125)" clip-path="url(#bar)">
+    <use href="#track"/><use href="#base"/>
+  </g>
+  <text x="30" y="191">Extra exposure from six products</text>
+  <text class="amount blue" x="770" y="191">+€106,358.98</text>
+  <g transform="translate(0 205)" clip-path="url(#bar)">
+    <use href="#track"/><use href="#base" opacity=".19"/><use href="#products"/>
+  </g>
+  <text x="30" y="271">Outstanding mortgage</text>
+  <text class="amount ochre" x="770" y="271">+€72,743.55</text>
+  <g transform="translate(0 285)" clip-path="url(#bar)">
+    <use href="#track"/><use href="#base" opacity=".19"/><use href="#products" opacity=".19"/><use href="#mortgage"/>
+  </g>
+
+  <text x="30" y="378" class="total">Total exposure</text>
+  <text x="251" y="378" class="total teal">1.70× capital</text>
+  <text class="amount total" x="770" y="378">€434,601.23</text>
+  <g transform="translate(0 393)" clip-path="url(#bar)">
+    <use href="#base"/><use href="#products"/><use href="#mortgage"/>
+    <path d="M465.0403 0V26 M646.1388 0V26" stroke="var(--paper)" stroke-width="2"/>
+  </g>
+  <text class="note" x="30" y="451">I use daily leverage targets and the property’s purchase price.</text>
+</svg>

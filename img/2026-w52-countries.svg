@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="900" height="585" role="img" aria-labelledby="title desc">
+  <title id="title">Where my money is invested</title>
+  <desc id="desc">My full invested capital of €255,498.70 before leverage on 23 December 2026. United States 56.25%, Germany 16.37%, France 3.74%, Netherlands 3.33%, 23 other countries 13.35%, Crypto &amp; wallet assets 4.30%, Unallocated 2.66%. Germany includes property equity. Wallet assets and unallocated fund and policy balances have no assigned country.</desc>
+  <style>
+    svg { --ink:#1f2937; --muted:#526272; --paper:#fff; --edge:#d1d9e0; --teal:#08796f; --blue:#2563b6; --ochre:#a55b0b; --berry:#b53e65; --purple:#7851ac; --slate:#50687b; --neutral:#a8b7c3; }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --muted:#afbfcb; --paper:#0d1117; --edge:#3d4857; --teal:#50d2c0; --blue:#7db7ff; --ochre:#f3b864; --berry:#fa8ead; --purple:#c3a0ff; --slate:#9eb4c9; --neutral:#607589; }
+    }
+    text { font:23px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; font-variant-numeric:tabular-nums; fill:var(--ink); }
+    .title { font-size:30px; font-weight:700 }
+    .sub { font-size:20px; fill:var(--muted) }
+    .amount { text-anchor:end; font-weight:700 }
+    .code { font-size:20px; font-weight:700; fill:var(--paper) }
+    @media (max-width:560px) {
+      text { font-size:25px }
+      .sub { font-size:22px }
+    }
+  </style>
+  <rect x="1" y="1" width="798" height="518" rx="17" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <text class="title" x="30" y="48">Where my money is invested</text>
+  <text class="sub" text-anchor="end" x="770" y="47">Before leverage</text>
+  <path d="M30 71H770 M400 339H770 M30 453H770" stroke="var(--edge)"/>
+  <g transform="translate(198 262)" text-anchor="middle">
+    <g stroke="var(--paper)" stroke-width="3">
+      <path fill="var(--teal)" d="M0.0000 -169.0000A169 169 0 1 1 -64.6991 156.1251L-35.9865 86.8388A94 94 0 1 0 0.0000 -94.0000Z"><title>United States · 56.25%</title></path>
+      <path fill="var(--blue)" d="M-64.6991 156.1251A169 169 0 0 1 -167.1177 25.1532L-92.9530 13.9905A94 94 0 0 0 -35.9865 86.8388Z"><title>Germany · 16.37%</title></path>
+      <path fill="var(--ochre)" d="M-167.1177 25.1532A169 169 0 0 1 -168.3837 -14.4199L-93.6572 -8.0206A94 94 0 0 0 -92.9530 13.9905Z"><title>France · 3.74%</title></path>
+      <path fill="var(--berry)" d="M-168.3837 -14.4199A169 169 0 0 1 -161.7264 -49.0467L-89.9543 -27.2804A94 94 0 0 0 -93.6572 -8.0206Z"><title>Netherlands · 3.33%</title></path>
+      <path fill="var(--purple)" d="M-161.7264 -49.0467A169 169 0 0 1 -71.6434 -153.0628L-39.8490 -85.1355A94 94 0 0 0 -89.9543 -27.2804Z"><title>23 other countries · 13.35%</title></path>
+      <path fill="var(--slate)" d="M-71.6434 -153.0628A169 169 0 0 1 -28.1546 -166.6383L-15.6600 -92.6864A94 94 0 0 0 -39.8490 -85.1355Z"><title>Crypto &amp; wallet assets · 4.30%</title></path>
+      <path fill="var(--neutral)" d="M-28.1546 -166.6383A169 169 0 0 1 -0.0000 -169.0000L-0.0000 -94.0000A94 94 0 0 0 -15.6600 -92.6864Z"><title>Unallocated · 2.66%</title></path>
+    </g>
+    <text class="title" y="-1">€255,499</text>
+    <text class="sub" y="29">Invested capital</text>
+    <text class="code" x="130" y="32">US</text>
+    <text class="code" x="-103" y="88">DE</text>
+  </g>
+  <rect x="400" y="92" width="17" height="17" rx="4" fill="var(--teal)"/>
+  <text x="431" y="109">United States</text>
+  <text x="770" y="109" class="amount">56.25%</text>
+  <rect x="400" y="143" width="17" height="17" rx="4" fill="var(--blue)"/>
+  <text x="431" y="160">Germany</text>
+  <text x="770" y="160" class="amount">16.37%</text>
+  <rect x="400" y="194" width="17" height="17" rx="4" fill="var(--ochre)"/>
+  <text x="431" y="211">France</text>
+  <text x="770" y="211" class="amount">3.74%</text>
+  <rect x="400" y="245" width="17" height="17" rx="4" fill="var(--berry)"/>
+  <text x="431" y="262">Netherlands</text>
+  <text x="770" y="262" class="amount">3.33%</text>
+  <rect x="400" y="296" width="17" height="17" rx="4" fill="var(--purple)"/>
+  <text x="431" y="313">23 other countries</text>
+  <text x="770" y="313" class="amount">13.35%</text>
+  <rect x="400" y="355" width="17" height="17" rx="4" fill="var(--slate)"/>
+  <text x="431" y="372">Crypto &amp; wallet assets</text>
+  <text x="770" y="372" class="amount">4.30%</text>
+  <rect x="400" y="406" width="17" height="17" rx="4" fill="var(--neutral)"/>
+  <text x="431" y="423">Unallocated</text>
+  <text x="770" y="423" class="amount">2.66%</text>
+  <text class="sub" x="30" y="493">Germany includes €32,256 of equity in my property.</text>
+  <text class="sub" x="770" y="493" text-anchor="end">23 Dec 2026</text>
+</svg>

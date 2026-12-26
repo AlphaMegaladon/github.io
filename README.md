@@ -15,6 +15,15 @@
 ## Posts
 
 <div class="post-list">
+  <a class="post-card" href="posts/2026-w52.html">
+    <div class="post-card-meta">
+      <span>2026-12-26 · Week 52</span>
+      <span class="post-card-tag">Finance</span>
+    </div>
+    <div class="post-card-title">2026-W52 — Would I Buy My Own Portfolio Again?</div>
+    <p class="post-card-excerpt">I found six ways to own Apple and more leverage in my property than in my 3× Nasdaq product. Explore my portfolio and see what I’d do with €250,000 today.</p>
+  </a>
+
   <a class="post-card" href="posts/2026-w51.html">
     <div class="post-card-meta">
       <span>2026-12-19 · Week 51</span>
